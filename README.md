@@ -1,2 +1,3 @@
-# Safe_Campus
-SafeCampus adalah aplikasi web pelaporan keamanan kampus. Sebagai Project Manager, saya memimpin enam anggota tim dalam siklus pengembangan. Saya bertanggung jawab menyusun perencanaan proyek, penjadwalan, membagi tugas dari desain UI/UX hingga database, dan memastikan semua kualitas dari rilis akhir perangkat lunak mencapai standar mutu yang baik.
+# Project-Web-SafeCampus-IPPL
+
+SafeCampus adalah sistem pelaporan anti-bullying berbasis web yang memungkinkan mahasiswa melaporkan kasus bullying secara anonim serta mendapatkan dukungan kesehatan mental melalui fitur chat konselor dan self-assessment.
