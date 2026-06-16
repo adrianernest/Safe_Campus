@@ -29,16 +29,3 @@ Dalam pengembangan proyek ini, saya memimpin siklus pengembangan dan bertanggung
 * **Database:** (Misalnya: MySQL / PostgreSQL)
 * **Manajemen Proyek & Kolaborasi:** Git, GitHub
 
-## 👥 Tim Pengembang
-Keberhasilan aplikasi ini adalah hasil dedikasi dan kerja sama tim yang solid:
-* **Adrian Ernest Troy Rawung** – Project Manager
-* **Hilda** – (Isi dengan peran spesifiknya, misal: Lead Developer / Backend)
-* **Vincent** – (Isi dengan perannya, misal: Frontend Developer)
-* **Taufik** – (Isi dengan perannya)
-* **Nafila** – (Isi dengan perannya)
-* **Sinta** – (Isi dengan perannya)
-
-## 🚀 Cara Menjalankan Proyek (Instalasi Lokal)
-1. *Clone repository* ini ke dalam mesin lokal Anda:
-   ```bash
-   git clone [https://github.com/username-anda/Project-Web-SafeCampus-IPPL.git](https://github.com/username-anda/Project-Web-SafeCampus-IPPL.git)
